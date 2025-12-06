@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Quiz Bowl",
+  "description": "A polished, AI-enhanced quiz application replacing the legacy Tkinter tool. Features student testing modes and an AI-assisted admin dashboard for generating questions.",
+  "requestFramePermissions": []
+}
